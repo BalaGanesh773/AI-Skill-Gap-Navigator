@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  --card: 0 0% 100%;
+  --border: 214 32% 91%;
+  --muted: 215 16% 47%;
+}
+
+.dark {
+  --background: 222 47% 7%;
+  --foreground: 210 40% 98%;
+  --card: 222 40% 10%;
+  --border: 217 33% 20%;
+  --muted: 215 20% 65%;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.gradient-hero {
+  background: radial-gradient(circle at 20% 20%, rgba(37, 99, 235, 0.15), transparent 40%),
+              radial-gradient(circle at 80% 30%, rgba(16, 185, 129, 0.12), transparent 40%);
+}
+
+.card-glow {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.card-glow:hover {
+  box-shadow: 0 8px 30px rgba(37, 99, 235, 0.12);
+  transform: translateY(-2px);
+}
